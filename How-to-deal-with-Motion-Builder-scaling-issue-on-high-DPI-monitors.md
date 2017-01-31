@@ -2,8 +2,8 @@
 2. Navigate to the following registry subkey:  
 `HKEY_LOCAL_MACHINE > SOFTWARE > Microsoft > Windows > CurrentVersion > SideBySide`  
 3. Right-click, select NEW > DWORD (32 bit) Value  
-4. Type > PreferExternalManifest, and then press ENTER.  
-5. Right-click PreferExternalManifest, and then click Modify.  
+4. Type `PreferExternalManifest`, and then press ENTER.  
+5. Right-click `PreferExternalManifest`, and then click Modify.  
 6. Enter Value Data 1 and select Decimal.  
 7. Click OK. Exit Registry Editor.  
 
